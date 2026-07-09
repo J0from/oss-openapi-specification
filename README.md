@@ -1,3 +1,25 @@
+<!-- J0FROM -->
+# oss-openapi-specification
+
+**J0from OSS mirror — quarantine tier.** Named for its upstream so the name says what it is.
+
+- **Upstream:** https://github.com/OAI/OpenAPI-Specification.git
+- **mirror_state:** `forked`
+- **rolls_into:** shared-contracts
+
+**Intake pipeline — downstream-only; nothing is ever pushed to the real upstream:**
+
+```
+upstream --pull--> oss-<name>_pr --promote--> oss-<name> (quarantine) --fork--> J0 product (severed)
+```
+Detail: `workspace-ops/REPO_MANIFEST.yaml`.
+
+---
+Part of **J0from** (internal). Canonical repo map & governance: `workspace-ops/REPO_MANIFEST.yaml`. Branches: `main` + `staging` only (fleet branch-law). Owner: J0from.
+
+---
+_Existing README preserved below._
+
 # The OpenAPI Specification
 
 ![Build Status](https://github.com/OAI/OpenAPI-Specification/workflows/validate-markdown/badge.svg) [![Issue triagers](https://www.codetriage.com/oai/openapi-specification/badges/users.svg)](https://www.codetriage.com/oai/openapi-specification)
